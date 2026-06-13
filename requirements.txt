@@ -1,0 +1,12 @@
+streamlit
+torch
+torchvision
+numpy
+opencv-python
+matplotlib
+pillow
+pydicom
+pylibjpeg
+pylibjpeg-libjpeg
+pylibjpeg-openjpeg
+segmentation-models-pytorch
